@@ -29,6 +29,36 @@
 
 ---
 
+## In Plain Language
+
+Because addition is commutative ($a + b = b + a$) while subtraction is not ($a - b \ne b - a$), a finite set of integers $V$ can sometimes generate **many more pairwise differences $V - V$ than pairwise sums $V + V$**. The **Gyarmati–Hennecart–Ruzsa constant $C_{3a}$** measures how large this asymmetry can grow relative to the largest integer in $V$. Building huge examples uses base-$q$ "digits" drawn from a carefully chosen sparse mask $M \subseteq [0, B]$: previously, getting an *explicit finite* set required choosing a carry-free base $Q = 2B + 1 = 34,065$ so digits never collided, which inflated the numbers in $V$ and capped the best finite-certified bound at `1.19102809`.
+
+Here we shrink the base to a smaller **odd base $q = 27,995 < 2B + 1$**: even though carries now occur, choosing one minimum-cost representative from each complementary mod-$q$ pair $\{r, q - r\}$ keeps every pruned difference word `100%` collision-free modulo $q$, lifting the finite-depth ($N = 10^{13}$) certified bound to **`C_3a(V) > 1.19230254`** (merged upstream by Terence Tao as `[M2026]` in [`teorth/optimizationproblems#236`](https://github.com/teorth/optimizationproblems/pull/236)). **Scope & Limitations First:** This certifies the finite-depth partial win `p1` (`1.19230254 > 1.19102809`); it does not exceed Kleinwaks's non-explicit $N \to \infty$ asymptotic limit bound `1.19519192*`, and the exact true value of $C_{3a}$ remains open.
+
+- **Central File (`Start Here`):** [`object/finite_certificate_17086_27995.json`](./object/finite_certificate_17086_27995.json) — the `1,204`-byte finite-depth certificate verified in both 60-digit `mpmath` and pure integer-interval arithmetic via `bash verify-it-yourself/run_checks.sh` (`verify-it-yourself/check_c3a.py`).
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/we_star_constellation_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/we_star_constellation_light.svg">
+    <img alt="Erdos-GHR C_3a constellation and central file object/finite_certificate_17086_27995.json" src="./assets/we_star_constellation_light.svg" width="560">
+  </picture>
+  <br>
+  <sub><b>Knowledge Constellation &amp; Central File:</b> <code>object/finite_certificate_17086_27995.json</code> pinpointed inside the 4,078-node <code>we*</code> research galaxy (<a href="./assets/we_star_constellation_dark.svg">dark</a> · <a href="./assets/we_star_constellation_light.svg">light</a>).</sub>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/we_star_tree_teaser_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/we_star_tree_teaser_light.svg">
+    <img alt="Erdos-GHR C_3a reasoning-tree branch close-up" src="./assets/we_star_tree_teaser_light.svg" width="860">
+  </picture>
+  <br>
+  <sub><b>Epistemic Bet-Tree Branch (Excerpt):</b> close-up of our 8-node <code>Erdős–GHR C_3a</code> branch — <code>4✓</code> verified steps and <code>1✗</code> pruned hypothesis leading to the odd-base mod-<code>q</code> bijection (<a href="./assets/we_star_tree_teaser_dark.svg">dark</a> · <a href="./assets/we_star_tree_teaser_light.svg">light</a>; post-mortem in <a href="./LESSONS_LEARNED.md"><code>LESSONS_LEARNED.md</code></a>).</sub>
+</p>
+
+---
+
 ## 1. Verbatim Success Criterion & Partial Win `p1` from the Benchmark Target
 
 From `ghr-sum-difference-c3a.md`:
