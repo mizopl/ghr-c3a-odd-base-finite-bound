@@ -69,3 +69,26 @@ All three certificates and witness tables (`object/mask_17086.txt`, `object/sum_
 - **Prior-art credit (`@carson-olaf`):** We credit **Carson Olafson (`@carson-olaf`)** for prior independent discovery of the $(B = 17,086, q = 27,995)$ $k = 1$ tuple on 2026-08-12 in [`teorth/optimizationproblems#134`](https://github.com/teorth/optimizationproblems/pull/134#issuecomment-5299513691), and for the two-temperature $\langle 4, 5 \rangle$ parameters (`[O2026]`, `#148`) used in our $C_{3e}$ finite certificate.
 - **Independent third-party replays (`@arhancanli`, `@elder-plinius`):** Re-derived and replayed from scratch by **Arhan Canli (`@arhancanli`, Quantavane)** in [`arhancanli/quantavane-replays/tree/main/c3a`](https://github.com/arhancanli/quantavane-replays/tree/86099d017e3dc64ff2865a54d0fc55a35093430d/c3a) ([`PR #236` comment](https://github.com/teorth/optimizationproblems/pull/236#issuecomment-5591952940)) and by **Pliny (`@elder-plinius`)** ([`V3R1T4S#485` comment](https://github.com/elder-plinius/V3R1T4S/pull/485#issuecomment-5568341920)), whose [`elder-plinius/V3R1T4S`](https://github.com/elder-plinius/V3R1T4S) benchmark catalyzed this work.
 - **Project repository:** [`mizopl/we-star`](https://github.com/mizopl/we-star).
+
+<table>
+  <tr>
+    <td align="center" width="38%">
+      <a href="./assets/we_star_constellation_dark.svg">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/we_star_constellation_dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/we_star_constellation_light.svg">
+          <img alt="Obsidian vault constellation" src="./assets/we_star_constellation_light.svg" width="200">
+        </picture>
+      </a>
+    </td>
+    <td align="center" width="62%">
+      <a href="./assets/we_star_tree_teaser_dark.svg">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/we_star_tree_teaser_dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/we_star_tree_teaser_light.svg">
+          <img alt="we-star reasoning-tree excerpt" src="./assets/we_star_tree_teaser_light.svg" width="380">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
