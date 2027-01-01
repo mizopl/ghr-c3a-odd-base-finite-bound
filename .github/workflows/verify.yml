@@ -1,0 +1,30 @@
+name: Verify GHR C_3a & C_3e Certificates
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install mpmath
+        run: python3 -m pip install --disable-pip-version-check mpmath
+
+      - name: Verify C_3a & C_3e finite-depth certificates and negative control
+        run: sh verify-it-yourself/run_checks.sh

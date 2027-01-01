@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you reference this finite-depth Gyarmati-Hennecart-Ruzsa lower-bound certificate or verifier, you can use the metadata below."
 type: software
 title: "Explicit Finite-Depth (N = 10^13) Odd-Base Lower Bound C_3a > 1.19230254 for the Gyarmati-Hennecart-Ruzsa Constant"
+version: "1.0.0"
+date-released: "2027-01-01"
 authors:
   - family-names: "mizopl"
     alias: "we*"
